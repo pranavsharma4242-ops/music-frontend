@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundWave Music</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-4 bg-gray-900 border-b border-gray-800">
+    <div class="text-3xl font-bold flex items-center">
+      <span class="text-pink-500 mr-2"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+      SoundWave
+    </div>
+    <div class="flex gap-8 text-lg">
+      <a href="#" class="hover:text-pink-400">Features</a>
+      <a href="#" class="hover:text-pink-400">Pricing</a>
+      <a href="#" class="hover:text-pink-400">Download</a>
+    </div>
+    <div class="flex gap-4">
+      <button class="text-white font-medium">Log In</button>
+      <button class="bg-pink-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-pink-600">Sign Up Free</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center pt-20 pb-16 bg-gradient-to-b from-purple-800 to-gray-900">
+    <h1 class="text-6xl font-extrabold text-pink-400 mb-6">Music for Everyone</h1>
+    <p class="text-2xl text-gray-300 mb-10">Stream millions of songs, create playlists, discover new artists, and enjoy music without limits.</p>
+    <div class="flex justify-center gap-4 mb-10">
+      <button class="bg-pink-500 text-white px-8 py-4 text-xl rounded-xl font-bold hover:bg-pink-600">Start Listening Free</button>
+      <button class="bg-gray-800 text-white px-8 py-4 text-xl rounded-xl border border-pink-500 hover:border-pink-700">Download App</button>
+    </div>
+    <div class="mx-auto w-96 bg-gray-800 rounded-xl p-5 shadow-lg">
+      <div class="flex items-center gap-4 mb-2">
+        <div class="w-14 h-14 bg-pink-400 rounded-lg"></div>
+        <div>
+          <div class="font-bold text-lg">Summer Vibes</div>
+          <div class="text-sm text-gray-400">The Midnight Collective</div>
+          <div class="text-sm text-gray-400">Album · 2024</div>
+        </div>
+      </div>
+      <input type="range" min="0" max="225" value="24" class="w-full accent-pink-500"/>
+      <div class="flex justify-between text-sm text-gray-400 mt-2">
+        <span>1:24</span>
+        <span>3:45</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Section -->
+  <section class="py-20 bg-gray-900">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-2">Search Music</h2>
+      <p class="text-lg text-gray-400 mb-8">Find your favorite songs, artists, albums, and playlists</p>
+      <div class="flex flex-col gap-3">
+        <input type="text" id="searchInput" placeholder="Search for songs, artists, albums..." class="w-full py-4 px-6 rounded-xl bg-gray-800 text-lg text-white outline-none border-2 border-pink-500 shadow-md focus:bg-gray-700"/>
+        <div class="flex justify-between gap-4">
+          <select class="bg-gray-800 text-white px-4 py-2 rounded-xl border border-gray-700">
+            <option>Songs Only</option>
+            <option>Albums Only</option>
+            <option>Artists Only</option>
+            <option>Playlists Only</option>
+            <option>All</option>
+          </select>
+          <select class="bg-gray-800 text-white px-4 py-2 rounded-xl border border-gray-700">
+            <option>Name (A-Z)</option>
+            <option>Name (Z-A)</option>
+            <option>Popularity</option>
+            <option>Recent</option>
+            <option>Relevance</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 bg-gray-900">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">100M+ Songs</h3>
+        <p class="text-gray-400 text-center">Access the world's largest music library with new releases every day.</p>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">Offline Playback</h3>
+        <p class="text-gray-400 text-center">Download your favorite tracks and listen without internet connection.</p>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">Live Radio</h3>
+        <p class="text-gray-400 text-center">Tune into curated radio stations and discover new music 24/7.</p>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">Collaborative Playlists</h3>
+        <p class="text-gray-400 text-center">Create and share playlists with friends and family in real-time.</p>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">AI Recommendations</h3>
+        <p class="text-gray-400 text-center">Get personalized music suggestions based on your listening habits.</p>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 flex flex-col items-center">
+        <span class="bg-pink-500 p-4 rounded-full mb-4"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+        <h3 class="text-xl font-semibold mb-2">Your Library</h3>
+        <p class="text-gray-400 text-center">Organize your music collection with albums, playlists, and favorites.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Playlist Section -->
+  <section class="py-20 bg-gray-900">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-2">Your Playlists</h2>
+      <p class="text-lg text-gray-400 mb-8">Create, organize, and share your favorite music collections</p>
+      <div class="bg-gray-800 rounded-xl p-6">
+        <table class="w-full text-left">
+          <thead>
+            <tr class="text-pink-300">
+              <th>#</th>
+              <th>Title</th>
+              <th>Album</th>
+              <th class="text-right">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="flex items-center gap-3 py-2">
+                <span class="w-9 h-9 bg-pink-400 rounded-lg"></span>
+                <span>Midnight Dreams<br><span class="text-sm text-gray-400">Luna Sky</span></span>
+              </td>
+              <td>Echoes</td>
+              <td class="text-right">3:45</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="flex items-center gap-3 py-2">
+                <span class="w-9 h-9 bg-blue-500 rounded-lg"></span>
+                <span>Electric Pulse<br><span class="text-sm text-gray-400">Neon Riders</span></span>
+              </td>
+              <td>Digital Horizons</td>
+              <td class="text-right">4:12</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="flex items-center gap-3 py-2">
+                <span class="w-9 h-9 bg-orange-300 rounded-lg"></span>
+                <span>Sunset Boulevard<br><span class="text-sm text-gray-400">The Wanderers</span></span>
+              </td>
+              <td>Golden Hour</td>
+              <td class="text-right">3:28</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="flex items-center gap-3 py-2">
+                <span class="w-9 h-9 bg-pink-400 rounded-lg"></span>
+                <span>Crystal Clear<br><span class="text-sm text-gray-400">Luna Sky</span></span>
+              </td>
+              <td>Echoes</td>
+              <td class="text-right">3:56</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="flex items-center gap-3 py-2">
+                <span class="w-9 h-9 bg-blue-500 rounded-lg"></span>
+                <span>Neon Nights<br><span class="text-sm text-gray-400">Neon Riders</span></span>
+              </td>
+              <td>Digital Horizons</td>
+              <td class="text-right">4:05</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-8 mt-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-gray-400">
+      <div>
+        <h4 class="font-bold text-pink-500 mb-2">SoundWave</h4>
+        <div class="flex gap-2">
+          <a href="#"><svg width="24" height="24" fill="white"><circle cx="12" cy="12" r="10"/></svg></a>
+          <a href="#"><svg width="24" height="24" fill="white"><circle cx="12" cy="12" r="10"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 class="font-bold mb-2">Company</h5>
+        <ul>
+          <li><a href="#" class="hover:text-pink-500">About</a></li>
+          <li><a href="#" class="hover:text-pink-500">Jobs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold mb-2">Useful</h5>
+        <ul>
+          <li><a href="#" class="hover:text-pink-500">Support</a></li>
+          <li><a href="#" class="hover:text-pink-500">Web Player</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold mb-2">Legal</h5>
+        <ul>
+          <li><a href="#" class="hover:text-pink-500">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-pink-500">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center mt-8 text-gray-400 text-sm">
+      &copy; 2024 SoundWave Music. All rights reserved. <span class="ml-2">Made with <span class="text-pink-500">♥</span> for music lovers</span>
+    </div>
+  </footer>
+
+  <!-- Minimal JS Example -->
+  <script>
+    document.getElementById('searchInput').addEventListener('input', function(){
+      // Demo: Log the search value. Replace with actual filtering logic as needed.
+      console.log('Searching:', this.value);
+    });
+  </script>
+</body>
+
+
+
+ <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-4 bg-gray-900 border-b border-gray-800">
+    <div class="text-3xl font-bold flex items-center">
+      <span class="text-pink-500 mr-2"><svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="#d946ef"/></svg></span>
+      SoundWave
+    </div>
+    <div class="flex gap-8 text-lg">
+      <a href="#" class="hover:text-pink-400">Features</a>
+      <a href="#" class="hover:text-pink-400">Pricing</a>
+      <a href="#" class="hover:text-pink-400">Download</a>
+    </div>
+    <div class="flex gap-4">
+      <button class="text-white font-medium" onclick="showSignup()">Log In</button>
+      <button class="bg-pink-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-pink-600" onclick="showSignup()">Sign Up Free</button>
+    </div>
+  </nav>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50 hidden">
+    <div class="bg-gray-800 rounded-xl p-8 shadow-2xl max-w-md w-full">
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="text-2xl font-bold text-pink-400">Sign Up</h2>
+        <button onclick="hideSignup()" class="text-gray-500 text-2xl hover:text-pink-500">&times;</button>
+      </div>
+      <form id="signupForm" autocomplete="off">
+        <input required type="text" placeholder="Username" class="w-full mb-4 px-4 py-2 rounded bg-gray-700 text-white outline-none focus:ring-2 focus:ring-pink-500">
+        <input required type="email" placeholder="Email" class="w-full mb-4 px-4 py-2 rounded bg-gray-700 text-white outline-none focus:ring-2 focus:ring-pink-500">
+        <input required type="password" placeholder="Password" class="w-full mb-6 px-4 py-2 rounded bg-gray-700 text-white outline-none focus:ring-2 focus:ring-pink-500">
+        <button type="submit" class="w-full bg-pink-500 py-2 rounded font-bold hover:bg-pink-600">Create Account</button>
+      </form>
+      <div id="signupSuccess" class="mt-4 text-green-400 font-bold text-center hidden">Signed up successfully!</div>
+    </div>
+  </div>
+
+  <!-- Hero and other sections same as before ... -->
+
+  <!-- Playlist Section with Pictures -->
+  <section class="py-20 bg-gray-900">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-2">Your Playlists</h2>
+      <p class="text-lg text-gray-400 mb-8">Create, organize, and share your favorite music collections</p>
+      <div class="bg-gray-800 rounded-xl p-6">
+        <table class="w-full text-left">
+          <thead>
+            <tr class="text-pink-300">
+              <th>#</th>
+              <th>Title / Cover</th>
+              <th>Album</th>
+              <th class="text-right">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="flex items-center gap-3 py-2">
+                <img src="Screenshot-2025-11-05-214944.jpg" alt="Cover" class="w-9 h-9 rounded-lg object-cover" />
+                <span>Midnight Dreams<br><span class="text-sm text-gray-400">Luna Sky</span></span>
+              </td>
+              <td>Echoes</td>
+              <td class="text-right">3:45</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="flex items-center gap-3 py-2">
+                <img src="Screenshot-2025-11-05-214920.jpg" alt="Cover" class="w-9 h-9 rounded-lg object-cover" />
+                <span>Electric Pulse<br><span class="text-sm text-gray-400">Neon Riders</span></span>
+              </td>
+              <td>Digital Horizons</td>
+              <td class="text-right">4:12</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="flex items-center gap-3 py-2">
+                <img src="Screenshot-2025-11-05-215132.jpg" alt="Cover" class="w-9 h-9 rounded-lg object-cover" />
+                <span>Sunset Boulevard<br><span class="text-sm text-gray-400">The Wanderers</span></span>
+              </td>
+              <td>Golden Hour</td>
+              <td class="text-right">3:28</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="flex items-center gap-3 py-2">
+                <img src="Screenshot-2025-11-05-215013.jpg" alt="Cover" class="w-9 h-9 rounded-lg object-cover" />
+                <span>Crystal Clear<br><span class="text-sm text-gray-400">Luna Sky</span></span>
+              </td>
+              <td>Echoes</td>
+              <td class="text-right">3:56</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="flex items-center gap-3 py-2">
+                <img src="Screenshot-2025-11-05-215000.jpg" alt="Cover" class="w-9 h-9 rounded-lg object-cover" />
+                <span>Neon Nights<br><span class="text-sm text-gray-400">Neon Riders</span></span>
+              </td>
+              <td>Digital Horizons</td>
+              <td class="text-right">4:05</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (same as before) ... -->
+
+  <!-- Include all previous HTML sections, JS -->
+  <script>
+    // Modal popup logic
+    function showSignup() {
+      document.getElementById('signupModal').classList.remove('hidden');
+    }
+    function hideSignup() {
+      document.getElementById('signupModal').classList.add('hidden');
+      document.getElementById('signupSuccess').classList.add('hidden');
+    }
+    // Demo signup submit handler
+    document.getElementById('signupForm').onsubmit = function(e) {
+      e.preventDefault();
+      document.getElementById('signupSuccess').classList.remove('hidden');
+      setTimeout(hideSignup, 2000);
+    }
+  </script>
+</body>
+</html>
